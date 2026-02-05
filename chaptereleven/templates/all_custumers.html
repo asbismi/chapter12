@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Customers</title>
+</head>
+<body>
+    <h1>All Customers (Sorted by Name)</h1>
+
+    <ul>
+        {% for customer in customers %}
+            <li>{{ customer.name }} - {{ customer.email }}</li>
+        {% empty %}
+            <li>No customers found</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{% url 'filtered_customers' %}">View @example.com Customers</a>
+</body>
+</html>
